@@ -1,12 +1,12 @@
 # dsh-plugins
 
-DeepSeek Harness（DSH）插件源码，公开分享。
+DeepSeek Harness（DSH）插件
 
 ## 插件列表
 
 | 插件 | 说明 | 版本 | 平台 |
 | --- | --- | --- | --- |
-| [快拍 Kuaipai](kuaipai/README.md) | 用 USB 数据线连接 Android 手机，新拍的照片自动出现在 DSH 当前输入框的附件栏，由你手动发送。 | 1.1.0 | Windows |
+| [快拍 Kuaipai](kuaipai/README.md) | 用 USB 数据线连接 Android 手机，新拍的照片自动出现在 DSH 当前输入框的附件栏，照片由手动发送。 | 1.1.0 | Windows |
 
 每个插件都在自己的子目录里，安装方法、使用前提和已知限制见对应插件的 README。
 
