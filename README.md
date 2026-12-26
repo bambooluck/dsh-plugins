@@ -1,6 +1,6 @@
 # dsh-plugins
 
-江澜（bambooluck）写的 DeepSeek Harness（DSH）插件源码，公开分享。
+DeepSeek Harness（DSH）插件源码，公开分享。
 
 ## 插件列表
 
