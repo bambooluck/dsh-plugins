@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Kuaipai",
+    "description": "Connect an Android phone over USB. Newly taken photos appear in the current DSH composer for you to send manually.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,15 @@
+# 第三方 ADB 工具不随仓库分发
+**/adb/
+**/adb.zip
+**/adb-home/
+
+# 快拍运行时的临时文件
+kuaipai/plugin/tmp*/
+kuaipai/plugin/work*/
+**/node_modules/
+*.log
+*.tmp
+
+# 系统杂项
+.DS_Store
+Thumbs.db

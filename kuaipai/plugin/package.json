@@ -1,0 +1,27 @@
+{
+  "name": "dsh-jianglan-kuaipai",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "快拍：Android 手机 USB 直连，新拍照片进入当前对话输入框。",
+  "license": "MIT",
+  "author": "bambooluck",
+  "engines": { "node": ">=18" },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "server.mjs", "client.js", "cordis.patch.yml", "locale", "docs", "icon.svg"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-conversation"]
+    }
+  }
+}
